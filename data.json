@@ -1,14 +1,24 @@
 {
   "meta": {
-    "last_scan": "2026-12-10 06:25:38 WIB",
-    "discovered": 435,
-    "fetched": 435,
-    "matched": 2,
+    "last_scan": "2026-12-10 21:23:41 WIB",
+    "discovered": 449,
+    "fetched": 449,
+    "matched": 3,
     "errors": 0,
     "workers": 20,
     "status": "success"
   },
   "articles": [
+    {
+      "url": "https://rri.co.id/surakarta/ekonomi/bisnis/2964769/menjelang-nataru-harga-sembako-di-kota-solo-terus-merangkak-naik",
+      "title": "Menjelang Nataru Harga Sembako di Kota Solo Terus Merangkak Naik",
+      "category": "ekonomi",
+      "author": "Qaasid Ahmad Argadiraksa",
+      "published": "10 Des 2026",
+      "published_date": "2026-12-10",
+      "sifa": true,
+      "edwi": false
+    },
     {
       "url": "https://rri.co.id/surakarta/ekonomi/bisnis/2963951/hut-ke-45-harpi-melati-surakarta-teguhkan-komitmen-lestarikan-pakem-adat-jawa",
       "title": "HUT ke-45, HARPI Melati Surakarta Teguhkan Komitmen Lestarikan Pakem Adat Jawa",
